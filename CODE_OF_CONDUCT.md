@@ -4,7 +4,7 @@
 We pledge to make participation in our community a harassment-free experience for everyone.
 
 ## Our Standards
-Examples of behavior that contributes to a positive environment include respectful communication.
+Examples of behavior that contribute to a positive environment include respectful communication.
 
 ## Enforcement Responsibilities
 Community leaders are responsible for enforcing the standards.
